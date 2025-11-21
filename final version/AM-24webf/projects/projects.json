@@ -1,0 +1,62 @@
+[
+  
+  {
+    "name": "IDEATHON",
+    "desc": "It brings together students with innovative ideas to brainstorm and come up with real-world problems.",
+    "image": "instagrammern",
+    "category": "mern",
+    "links": {
+      "Photos": "g drive link"
+    }
+  },
+  {
+    "name": "ELOCUTION",
+    "desc": "It helps in developing communication abilities and fosters a sense of self-expression among participants. ",
+    "image": "flipkartmern",
+    "category": "mern",
+    "links": {
+      "Photos": "g drive link",
+      "Glimps": "elocution link"
+    }
+  },
+  {
+    "name": "WALKATHON",
+    "desc": "A walkathon is a awareness event where people come together to walk for a cause in a spirited and community-driven atmosphere",
+    "image": "resumegen",
+    "category": "mern",
+    "links": {
+      "Photos ": "gdrive link",
+      "Glimps": "walkathon video"
+    }
+  },
+  {
+    "name": "CULTURAL NIGHT",
+    "desc": "Immerse yourself in a vibrant mosaic of traditions and festivities at our cultural night extravaganza.",
+    "image": "reactprojects",
+    "category": "mern",
+    "links": {
+      "Photos": "g drive link",
+      "Glimps": "cultural night "
+    }
+  },
+  {
+    "name": "BONFIRE",
+    "desc": "A bonfire is a cozy gathering around a warm and crackling fire, where students come together to enjoy each other's company . ",
+    "image": "flipkartphp",
+    "category": "lamp",
+    "links": {
+      "Photos": "g drive link",
+      "Glimps": "bornfire vedio "
+    }
+  },
+  {
+    "name": "EXPERTISE TALK",
+    "desc": "An expertise talk conducted by Loginware is an enlightening and informative session where industry professionals share their knowledge and insights ",
+    "image": "jspro",
+    "category": "basicweb",
+    "links": {
+      "Photos": "Expert talk  ",
+      "Glimps": " g drive link "
+    }
+  }
+]
